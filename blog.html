@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>blog</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- <link rel="stylesheet" href="style.css"> -->
+   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+ 
+  <link rel="stylesheet" href="blog.css">
+   
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div class="container d-flex justify-content-between align-items-center">
+    <span><i class="fa fa-paper-plane"></i> hassanbadha33@email.com</span>
+    <div class="top-social">
+  <a href="https://www.facebook.com/mohadefantastic.powy/" target="_blank">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+  <a href="https://www.instagram.com/mohamed_ahmd_officiall/" target="_blank">
+    <i class="fab fa-instagram"></i>
+  </a>
+  <a href="https://www.linkedin.com/in/mohamed-ahmed-11ba983a2/" target="_blank">
+    <i class="fab fa-linkedin-in"></i>
+  </a>
+  <!-- <a href="https://twitter.com/yourusername" target="_blank">
+    <i class="fab fa-twitter"></i>
+  </a> -->
+</div>
+
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="main-header" data-aos="fade-up" data-aos-duration="3000">
+  <div class="container header-wrapper">
+
+    <!-- LOGO -->
+    <div class="logo-box">
+      <div class="logo-icon">
+        <i class="fa fa-building"></i>
+      </div>
+      <div class="logo-text">
+        <h4>WILCON</h4>
+        <small>CONSTRUCTION COMPANY</small>
+      </div>
+    </div>
+
+    <!-- HEADER INFO -->
+    <div class="header-info">
+      <div class="info-item">
+        <i class="fa fa-phone"></i>
+        <div>
+          <strong>Free Call</strong><br>
+          <span>+254 791553368</span>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <i class="fa fa-paper-plane"></i>
+        <div>
+          <strong>Our Location</strong><br>
+          <span>Nairobi, Kenya</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</header>
+
+<!-- NAVBAR -->
+ <section id="HOME">
+<nav class="navbar navbar-expand-lg navbar-dark">
+
+  <div class="container">
+    <button class="navbar-toggler" data-toggle="collapse" data-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav mr-auto">
+        <li class="nav-item "><a class="nav-link" href="index.html">HOME</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About US</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">SERVICES</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects.html">PROJECTS</a></li>
+        <li class="nav-item active"><a class="nav-link" href="#BLOG">BLOG</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">CONTACTS</a></li>
+      </ul>
+     <a class="btn inquire-btn" href="#" id="openQuote">INQUIRE NOW</a>
+
+<div class="quote-modal" id="quoteModal">
+   
+  <div class="quote-box">
+    <span class="close-modal" id="closeQuote">&times;</span>
+
+    <h3>Request Quote</h3>
+
+   <form id="quoteForm">
+  <input type="text" id="firstName" placeholder="First Name" required>
+  <input type="text" id="lastName" placeholder="Last Name" required>
+  <input type="email" id="email" placeholder="Email Address" required>
+  <input type="tel" id="phone" placeholder="Phone Number" required>
+
+  <select id="service" required>
+    <option value="" disabled selected>Select Your Service</option>
+    <option value="Construction">Construction</option>
+    <option value="Road Works">Road Works</option>
+    <option value="Renovation">Renovation</option>
+    <option value="Project Management">Project Management</option>
+  </select>
+
+  <textarea id="message" placeholder="Your Message" required></textarea>
+
+  <button type="submit">REQUEST A QUOTE</button>
+</form>
+
+  </div>
+</div>
+
+
+    </div>
+  </div>
+</nav>
+</section>
+
+
+<!-- HERO -->
+<section class="hero" data-aos="fade-up" data-aos-duration="3000">
+  <div class="container">
+    <h1>Building Quality <br> Delivering Trust</h1>
+    <p>
+      With years of experience in construction and industrial services, we help businesses and communities build stronger, safer, and smarter environments.
+    </p>
+    <div class="hero-btns">
+      <a href="#SERVICES" class="btn btn-orange">OUR SERVICES</a>
+      <a href="#CONTACTS" class="btn btn-outline">REQUEST A QUOTE</a>
+    </div>
+  </div>
+</section>
+
+
+
+     
+
+
+<section class="blog-section" data-aos="fade-up" data-aos-duration="3000">
+  <div class="container" data-aos="fade-up" data-aos-duration="3000">
+    <div class="section-title">
+      <span>OUR BLOG</span>
+      <h2>Latest Blog Updates</h2>
+    </div>
+
+    <div class="blog-grid" data-aos="fade-up" data-aos-duration="3000">
+      <!-- Blog Card -->
+      <div class="blog-card">
+        <div class="blog-image">
+          <img src="image_3.jpg" alt="Blog">
+          <div class="blog-meta">
+           <span><i class="fa-regular fa-calendar"></i> Sept 06, 2020</span>
+  <span><i class="fa-regular fa-user"></i> Admin</span>
+  <span><i class="fa-regular fa-comments"></i> 3</span>
+          </div>
+        </div>
+        <div class="blog-content">
+          <h3>Best for any industrial & business solution</h3>
+          <a href="single.html" class="btn-read">Read More</a>
+        </div>
+      </div>
+
+      <!-- Blog Card -->
+      <div class="blog-card" data-aos="fade-up" data-aos-duration="3000">
+        <div class="blog-image">
+          <img src="image_4.jpg" alt="Blog">
+          <div class="blog-meta">
+           <span><i class="fa-regular fa-calendar"></i> Sept 06, 2020</span>
+  <span><i class="fa-regular fa-user"></i> Admin</span>
+  <span><i class="fa-regular fa-comments"></i> 3</span>
+          </div>
+        </div>
+        <div class="blog-content">
+          <h3>Best for any industrial & business solution</h3>
+          <a href="single.html" class="btn-read">Read More</a>
+        </div>
+      </div>
+
+      <!-- Blog Card -->
+      <div class="blog-card" data-aos="fade-up" data-aos-duration="3000">
+        <div class="blog-image">
+          <img src="build99.webp" alt="Blog">
+          <div class="blog-meta">
+            <span><i class="fa-regular fa-calendar"></i> Sept 06, 2020</span>
+  <span><i class="fa-regular fa-user"></i> Admin</span>
+  <span><i class="fa-regular fa-comments"></i> 3</span>
+          </div>
+        </div>
+        <div class="blog-content">
+          <h3>Best for any industrial & business solution</h3>
+          <a href="single.html" class="btn-read">Read More</a>
+        </div>
+      </div>
+
+
+ <!-- Card -->
+        <div class="blog-card" data-aos="fade-up" data-aos-duration="3000">
+        <div class="blog-image">
+          <img src="bulid9.jpg" alt="Blog">
+          <div class="blog-meta">
+            <span><i class="fa-regular fa-calendar"></i> Sept 06, 2020</span>
+  <span><i class="fa-regular fa-user"></i> Admin</span>
+  <span><i class="fa-regular fa-comments"></i> 3</span>
+          </div>
+        </div>
+        <div class="blog-content">
+          <h3>Best for any industrial & business solution</h3>
+          <a href="single.html" class="btn-read">Read More</a>
+        </div>
+      </div>
+
+ <!-- Card -->
+
+  <div class="blog-card" data-aos="fade-up" data-aos-duration="3000">
+        <div class="blog-image">
+          <img src="buil10.webp" alt="Blog">
+          <div class="blog-meta">
+            <span><i class="fa-regular fa-calendar"></i> Sept 06, 2020</span>
+  <span><i class="fa-regular fa-user"></i> Admin</span>
+  <span><i class="fa-regular fa-comments"></i> 3</span>
+          </div>
+        </div>
+        <div class="blog-content">
+          <h3>Best for any industrial & business solution</h3>
+          <a href="single.html" class="btn-read">Read More</a>
+        </div>
+      </div>
+
+
+ <!-- Card -->
+  <div class="blog-card" data-aos="fade-up" data-aos-duration="3000">
+        <div class="blog-image">
+          <img src="buil11.webp" alt="Blog">
+          <div class="blog-meta">
+            <span><i class="fa-regular fa-calendar"></i> Sept 06, 2020</span>
+  <span><i class="fa-regular fa-user"></i> Admin</span>
+  <span><i class="fa-regular fa-comments"></i> 3</span>
+          </div>
+        </div>
+        <div class="blog-content">
+          <h3>Best for any industrial & business solution</h3>
+          <a href="single.html" class="btn-read">Read More</a>
+        </div>
+      </div>
+
+
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<section class="vini-cta-block">
+    <div class="benzema-overlay">
+        <div class="hazard-container">
+            <div class="rodrygo-text-side">
+                <span class="militao-top-label">Working With Us</span>
+                <h2 class="alaba-main-title">
+                    <span class="orange-highlight">Contractors</span> & Construction <br> 
+                    Managers <span class="yellow-highlight">Since 1985</span>
+                </h2>
+                <div class="valverde-btn-area">
+                    <a href="contact.html" class="camavinga-quote-btn">Get a Quote</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="wilcon-newsletter">
+  <div class="wilcon-newsletter-inner">
+
+    <span class="wilcon-newsletter-label">— Our Newsletter</span>
+
+    <h2 class="wilcon-newsletter-title">
+      Join Our Newsletter for
+      <span>Exclusive Deals & Construction Insights!</span>
+    </h2>
+
+    <form class="wilcon-newsletter-form">
+      <div class="wilcon-input-wrap">
+        <span class="wilcon-input-icon">
+          <i class="fa fa-envelope"></i>
+        </span>
+        <input type="email" placeholder="Enter Email Address" required>
+      </div>
+
+      <button type="submit" class="wilcon-newsletter-btn">
+        Subscribe
+      </button>
+    </form>
+
+    <!-- Decorative images (optional) -->
+    <img src="hook.png" alt="" class="wilcon-newsletter-hook">
+    <img src="const4.avif" alt="" class="wilcon-newsletter-excavator">
+
+  </div>
+</section>
+
+
+
+
+<footer class="site-footer" id="CONTACTS" data-aos="fade-up" data-aos-duration="3000">
+  <div class="footer-container" data-aos="fade-up" data-aos-duration="3000">
+
+    <div class="footer-col">
+      <h4>About</h4>
+      <p>
+       We operate with full professional responsibility, ensuring safety, compliance, and accountability at every stage of the construction process.
+      </p>
+
+      <div class="footer-socials">
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.facebook.com/mohadefantastic.powy/"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/mohamed_ahmd_officiall/"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Links</h4>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">ABOUT US</a></li>
+        <li><a href="services.html">SERVICES</a></li>
+        <li><a href="projects.html">PROJECTS</a></li>
+        <li><a href="blog.html">BLOG</a></li>
+        <li><a href="contact.html">CONTACTS</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Customer Services</a></li>
+        <li><a href="#">Construction
+</a></li>
+        <li><a href="#">Architecture</a></li>
+        <li><a href="#">Reliable Equipment</a></li>
+        <li><a href="#">Renovation</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Have a Questions?</h4>
+      <ul class="footer-contact">
+        <li><i class="fas fa-map-marker-alt"></i> South C, Nairobi, Kenya</li>
+        <li><i class="fas fa-phone-alt"></i> +254 791 553 368</li>
+        <li><i class="fas fa-envelope"></i> hassanbadha33@gmail.com</li>
+      </ul>
+    </div>
+
+ 
+  </div>
+
+  <div class="footer-bottom">
+    <p>
+      © 2026 All rights reserved | Created  by Mohamed Ahmed 
+    </p>
+  </div>
+</footer>
+
+
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="window.js"></script>
+</body>
+</html> 

@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Wilcon Construction</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="about.css">
+   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+ <style>
+  /* 1. The Outer Wrapper: This breaks away from the sidebar */
+    .mason-ultimate-wrapper {
+        display: flex !important;
+        justify-content: center !important; 
+        align-items: center !important;
+        width: 100% !important;
+        clear: both !important; /* Forces it to the bottom, past the sidebar */
+        padding: 50px 0 !important; /* Large vertical padding for beauty */
+        box-sizing: border-box !important;
+    }
+
+    /* 2. The Button Styling */
+    .mason-view-all-btn {
+        display: inline-block !important;
+        background-color: #ff5e14 !important; /* Your construction orange */
+        color: #ffffff !important;
+        font-family: 'Poppins', 'Arial', sans-serif !important;
+        font-size: 16px !important;
+        font-weight: 300 !important;
+        text-transform: uppercase !important;
+        letter-spacing: 1.5px !important;
+        text-decoration: none !important;
+        align-items: center;
+        text-align: center;
+        
+        /* Shape and Border */
+        padding: 18px 15px !important;
+        border-radius: 80px !important; /* Perfect Pill Shape */
+        border: 2px solid transparent !important;
+        
+        /* Shadow and Glow */
+        box-shadow: 0 10px 25px rgba(255, 94, 20, 0.3) !important;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+        cursor: pointer !important;
+    }
+
+    /* 3. Hover Effects */
+    .mason-view-all-btn:hover {
+        background-color: #e04d0c !important;
+        transform: scale(1.05) translateY(-5px) !important; /* Pops out and moves up */
+        box-shadow: 0 15px 35px rgba(255, 94, 20, 0.5) !important;
+        color: #ffffff !important;
+    }
+
+    /* 4. Active (Click) Effect */
+    .mason-view-all-btn:active {
+        transform: scale(0.98) !important;
+    }
+</style>
+
+<script>
+    // JS to ensure the button is never "squeezed" by floating sidebars
+    window.addEventListener('load', function() {
+        const actionArea = document.getElementById('masonActionArea');
+        if (actionArea) {
+            // Force the width to match the screen width if it's trapped in a container
+            actionArea.style.marginLeft = "0px";
+            actionArea.style.marginRight = "0px";
+        }
+    });
+</script>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div class="container d-flex justify-content-between align-items-center">
+    <span><i class="fa fa-paper-plane"></i> hassanbadha33@email.com</span>
+    <div class="top-social">
+  <a href="https://www.facebook.com/mohadefantastic.powy/" target="_blank">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+  <a href="https://www.instagram.com/mohamed_ahmd_officiall/" target="_blank">
+    <i class="fab fa-instagram"></i>
+  </a>
+  <a href="https://www.linkedin.com/in/mohamed-ahmed-11ba983a2/" target="_blank">
+    <i class="fab fa-linkedin-in"></i>
+  </a>
+  <!-- <a  href="https://twitter.com/yourusername" target="_blank">
+    <i class="fab fa-twitter"></i>
+  </a> -->
+</div>
+
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="main-header" data-aos="fade-up" data-aos-duration="3000">
+  <div class="container header-wrapper">
+
+    <!-- LOGO -->
+    <div class="logo-box">
+      <div class="logo-icon">
+        <i class="fa fa-building"></i>
+      </div>
+      <div class="logo-text">
+        <h4>WILCON</h4>
+        <small>CONSTRUCTION COMPANY</small>
+      </div>
+    </div>
+
+    <!-- HEADER INFO -->
+    <div class="header-info">
+      <div class="info-item">
+        <i class="fa fa-phone"></i>
+        <div>
+          <strong>Free Call</strong><br>
+          <span>+254 791 553 368</span>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <i class="fa fa-paper-plane"></i>
+        <div>
+          <strong>Our Location</strong><br>
+          <span>Nairobi, Kenya</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</header>
+
+<!-- NAVBAR -->
+ <section id="HOME">
+<nav class="navbar navbar-expand-lg navbar-dark">
+
+  <div class="container">
+    <button class="navbar-toggler" data-toggle="collapse" data-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav mr-auto">
+        <li class="nav-item active"><a class="nav-link" href="#HOME">HOME</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About US</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">SERVICES</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects.html">PROJECTS</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">BLOG</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">CONTACTS</a></li>
+      </ul>
+     <a class="btn inquire-btn" href="#" id="openQuote">INQUIRE NOW</a>
+
+<div class="quote-modal" id="quoteModal">
+   
+  <div class="quote-box">
+    <span class="close-modal" id="closeQuote">&times;</span>
+
+    <h3>Request Quote</h3>
+
+   <form id="quoteForm">
+  <input type="text" id="firstName" placeholder="First Name" required>
+  <input type="text" id="lastName" placeholder="Last Name" required>
+  <input type="email" id="email" placeholder="Email Address" required>
+  <input type="tel" id="phone" placeholder="Phone Number" required>
+
+  <select id="service" required>
+    <option value="" disabled selected>Select Your Service</option>
+    <option value="Construction">Construction</option>
+    <option value="Road Works">Road Works</option>
+    <option value="Renovation">Renovation</option>
+    <option value="Project Management">Project Management</option>
+  </select>
+
+  <textarea id="message" placeholder="Your Message" required></textarea>
+
+  <button type="submit">REQUEST A QUOTE</button>
+</form>
+
+  </div>
+</div>
+
+
+    </div>
+  </div>
+</nav>
+</section>
+
+<!-- HERO -->
+<section class="hero" data-aos="fade-up" data-aos-duration="3000">
+  <div class="container">
+    <h1>Building Quality <br> Delivering Trust</h1>
+    <p>
+      With years of experience in construction and industrial services, we help businesses and communities build stronger, safer, and smarter environments.
+    </p>
+    <div class="hero-btns">
+      <a href="#SERVICES" class="btn btn-orange">OUR SERVICES</a>
+      <a href="#CONTACTS" class="btn btn-outline">REQUEST A QUOTE</a>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- FEATURES SECTION -->
+
+<section class="features" data-aos="fade-up" data-aos-duration="3000">
+  <div class="container-fluid">
+    <div class="row no-gutters">
+
+      <!-- Feature 1 -->
+      <div class="col-md-4 feature-box dark" data-aos="fade-up" data-aos-duration="3000">
+        <div class="feature-icon">
+          <i class="fa fa-hard-hat"></i>
+        </div>
+        <h4>Quality Construction</h4>
+        <p>
+         We deliver high-quality construction services using proven methods, durable materials, and strict quality control to ensure long-lasting results.
+        </p>
+      </div>
+
+      <!-- Feature 2 (Highlighted) -->
+      <div class="col-md-4 feature-box highlight" data-aos="fade-up" data-aos-duration="3000">
+        <div class="feature-icon">
+          <i class="fa fa-user-shield"></i>
+        </div>
+        <h4>Professional Liability</h4>
+        <p>
+         We operate with full professional responsibility, ensuring safety, compliance, and accountability at every stage of the construction process.
+        </p>
+      </div>
+
+      <!-- Feature 3 -->
+      <div class="col-md-4 feature-box dark" data-aos="fade-up" data-aos-duration="3000">
+        <div class="feature-icon">
+          <i class="fa fa-users"></i>
+        </div>
+        <h4>Dedicated To Our Clients</h4>
+        <p>
+         Client satisfaction is our priority. We listen, plan carefully, and work closely with our clients to deliver results that exceed expectations.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about-section" id="About US"  data-aos="fade-up" data-aos-duration="3000">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- LEFT IMAGE -->
+      <div class="col-lg-6 mb-4 mb-lg-0">
+        <div class="about-image">
+          <img src="eng1.jpg" alt="Construction Worker" data-aos="fade-up" data-aos-duration="3000">
+          <span class="orange-shape"></span>
+        </div>
+      </div>
+
+      <!-- RIGHT CONTENT -->
+      <div class="col-lg-6" data-aos="fade-up" data-aos-duration="3000">
+        <span class="about-subtitle">WELCOME TO WILCON</span>
+        <h2>Wilcon A Construction<br>Company</h2>
+
+        <div class="about-highlight">
+          <i class="fa fa-tools"></i>
+          <p>
+            We're in this business since 1975 and We provide
+            the best industrial services
+          </p>
+        </div>
+
+        <p class="about-text">
+          We are a professional construction company providing reliable building, renovation, and industrial services. With years of experience in the construction industry, we focus on delivering strong structures, modern designs, and long-lasting results.
+
+Our team works with dedication, precision, and safety in every project we handle.
+        </p>
+
+      <div class="about-video">
+  <!-- <div class="video-thumb" id="openVideo">
+    <i class="fa fa-play"></i>
+  </div> -->
+  <!-- <span>This is how we work on our clients, Watch video</span> -->
+</div> 
+
+
+
+
+
+      </div> 
+
+    </div>
+  </div>
+</section>
+
+
+<section class="cta-section" data-aos="fade-up" data-aos-duration="3000">
+  <div class="cta-overlay"></div>
+
+  <div class="cta-content">
+    <h2>PROVIDING PERSONALIZED AND HIGH QUALITY SERVICES </h2 data-aos="fade-up" data-aos-duration="3000"> 
+    <p>
+      We can manage your dream building. A small river named Duden flows by their place
+    </p>
+
+    <a href="contact.html" class="cta-btn">REQUEST A QUOTE</a>
+  </div>
+</section>
+
+
+<section class="services-section" id="SERVICES" data-aos="fade-up" data-aos-duration="3000">
+  <div class="container">
+    <div class="section-title">
+      <span>OUR SERVICES</span>
+      <h2>We Offer Services</h2>
+    </div>
+
+    <div class="services-grid" data-aos="fade-up" data-aos-duration="3000">
+      <!-- SERVICE 1 -->
+      <div class="service-card">
+        <div class="service-img">
+          <img src="Optimum-case-study.jpg" alt="Architecture">
+          <div class="service-icon">
+            <i class="fa fa-building"></i>
+          </div>
+        </div>
+        <div class="service-content">
+          <h3>Architecture</h3>
+          <p>
+           We design functional and modern architectural solutions that meet client needs and industry standards.
+          </p>
+          <a href="services.html" class="service-btn dark">READ MORE</a>
+        </div>
+      </div>
+
+      <!-- SERVICE 2 -->
+      <div class="service-card" data-aos="fade-up" data-aos-duration="3000">
+        <div class="service-img">
+          <img src="reno.jpg" alt="Renovation">
+          <div class="service-icon orange">
+            <i class="fa fa-tools"></i>
+          </div>
+        </div>
+        <div class="service-content">
+          <h3>Renovation</h3>
+          <p>
+           We transform existing spaces through high-quality renovation services that improve comfort, safety, and value.
+          </p>
+          <a href="services.html" class="service-btn orange">READ MORE</a>
+        </div>
+      </div>
+
+      <!-- SERVICE 3 -->
+      <div class="service-card" data-aos="fade-up" data-aos-duration="3000">
+        <div class="service-img">
+          <img src="eng6.jpg" alt="Construction">
+          <div class="service-icon">
+            <i class="fa fa-hard-hat"></i>
+          </div>
+        </div>
+        <div class="service-content">
+          <h3>Construction</h3>
+          <p>
+           From planning to completion, we deliver strong and reliable construction projects built to last.
+          </p>
+          <a href="services.html" class="service-btn dark">READ MORE</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="about-counter-section" data-aos="fade-up" data-aos-duration="3000">
+  <div class="container">
+    <div class="about-grid">
+
+      <!-- LEFT CONTENT -->
+      <div class="about-content" >
+        <span class="small-title">WILCON A CONSTRUCTION COMPANY</span>
+        <h2>Best Provider for Industrial Services</h2>
+
+        <p class="highlight">
+         We operate with full professional responsibility, ensuring safety, compliance, and accountability at every stage of the construction process.
+        </p>
+
+        <p>
+          We provide industrial construction solutions tailored to meet complex project requirements. Our expertise ensures efficiency, safety, and quality in every phase of development.
+        </p>
+      </div>
+
+      <!-- RIGHT IMAGE -->
+      <div class="about-image">
+        <img src="Optimum-case-study.jpg" alt="Construction">
+        
+      
+        <div class="counter-box orange">
+          <h3 class="counter" data-target="48000">0</h3>
+          <p>PROJECT COMPLETED</p>
+        </div>
+
+        <div class="counter-box white">
+          <h3 class="counter" data-target="54900">0</h3>
+          <p>HAPPY CUSTOMERS</p>
+        </div>
+      </div>
+
+
+
+    </div>
+  </div>
+</section>
+
+
+
+
+ <section class="projects-section" id="PROJECTS" data-aos="fade-up" data-aos-duration="3000">
+  <div class="container">
+    <div class="section-title">
+      <span>OUR GLOBAL WORK INDUSTRIES</span>
+      <h2>Latest Projects</h2>
+    </div>
+
+    <div class="projects-grid" data-aos="fade-up" data-aos-duration="3000">
+
+      <div class="project-card">
+        <div class="project-img">
+          
+          <img src="oip5.avif" alt="">
+          <div class="project-overlay">
+            <span class="tag">Building</span>
+            <h3>Commercial Office Complex</h3>
+            <p>📍 Westlands, Nairobi, Kenya</p>
+          </div>
+        </div>
+      </div>
+
+    
+      <div class="project-card" data-aos="fade-up" data-aos-duration="3000">
+        <div class="project-img">
+          <img src="project-1.jpg" alt="">
+          <div class="project-overlay">
+            <span class="tag">Building</span>
+            <h3>Industrial Warehouse Development</h3>
+            <p>📍 Industrial Area, Nairobi, Kenya</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card" data-aos="fade-up" data-aos-duration="3000">
+        <div class="project-img">
+          <img src="project-2.jpg" alt="">
+          <div class="project-overlay">
+            <span class="tag">Building</span>
+            <h3>Urban Road Expansion Project</h3>
+            <p>📍Thika Road, Nairobi, Kenya </p>
+          </div>
+        </div>
+      </div>
+
+
+ <div class="project-card" data-aos="fade-up" data-aos-duration="3000">
+        <div class="project-img">
+          <img src="buil1.webp" alt="">
+          <div class="project-overlay">
+            <span class="tag">Building</span>
+            <h3>Healthcare Facility Construction</h3>
+            <p>📍 Upper Hill, Nairobi, Kenya</p>
+          </div>
+        </div>
+      </div>
+
+
+
+      <div class="project-card" data-aos="fade-up" data-aos-duration="3000">
+        <div class="project-img">
+          <img src="project-6.jpg" alt="">
+          <div class="project-overlay">
+            <span class="tag">Building</span>
+            <h3>Seafront Hotel Development</h3>
+            <p>📍 Nyali, Mombasa, Kenya</p>
+          </div>
+        </div>
+      </div>
+
+<div class="project-card" data-aos="fade-up" data-aos-duration="3000">
+        <div class="project-img">
+          <img src="project-3.jpg" alt="">
+          <div class="project-overlay">
+            <span class="tag">Building</span>
+            <h3>Residential Apartment Building</h3>
+            <p>📍Kilimani, Nairobi, Kenya</p>
+          </div>
+        </div>
+      </div>
+
+
+<div class="mason-ultimate-wrapper" id="masonActionArea">
+    <a href="projects.html" class="mason-view-all-btn">
+        View All Projects
+    </a>
+</div>
+    </div>
+
+
+
+  </div>
+</section> 
+
+
+
+
+
+<!-- customers view -->
+
+<section class="testimonials" data-aos="fade-up" data-aos-duration="3000">
+  <div class="testimonials-container" data-aos="fade-up" data-aos-duration="3000">
+    
+    <!-- LEFT -->
+    <div class="testimonials-left">
+      <span class="small-title">What Our Clients Say</span>
+      <h2>
+        It's always a joy to hear that the work we do has
+        positively reviews
+      </h2>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="testimonials-right">
+
+
+<div class="testimonial-slide">
+  <p>
+    Working with this company was a smooth experience from start to finish.
+    Their professionalism and attention to detail exceeded our expectations.
+  Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusamus praesentium ducimus sapiente consequuntur nemo, repellat, eveniet minus dignissimos a dolorem maxime suscipit deleniti 
+
+  <div class="testimonial-user">
+    <img src="eng8.jpeg" alt="Client">
+    <div>
+      <h4>khalid mohamed</h4>
+      <span>Client</span>
+    </div>
+  </div>
+</div>
+
+<div class="testimonial-slide">
+  <p>
+    The team delivered high-quality work on time and within budget.
+    We would absolutely work with them again.
+    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dignissimos, sint assumenda delectus eligendi ea aspernatur repellendus aperiam vitae, odit in ipsam quis ut voluptate accusantium officia! Quasi error laborum tenetur.
+  </p>
+
+  <div class="testimonial-user">
+    <img src="eng10.jpg" alt="Client">
+    <div>
+      <h4>Michael Brown</h4>
+      <span>Customer</span>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+      <div class="testimonial-slide active">
+        <p>
+          Far far away, behind the word mountains, far from the countries
+          Vokalia and Consonantia, there live the blind texts. Separated
+          they live in Bookmarksgrove right at the coast of the Semantics,
+          a large language ocean. Lorem ipsum dolor sit amet consectetur adipisicing elit. A, blanditiis, unde doloremque
+        </p>
+
+        <div class="testimonial-user">
+          <img src="OIP7.webp" alt="Client">
+          <div>
+            <h4>Jeff Freshman</h4>
+            <span>Guests</span>
+          </div>
+        </div>
+      </div>
+
+
+
+
+      
+      <div class="testimonial-slide">
+        <p>
+          Excellent service and professional team. Highly recommended
+          for industrial and construction projects.
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nostrum hic labore ullam placeat vel voluptatem. Repellendus molestias, quas, quam doloribus debitis provident, tempore perferendis cum accusantium natus quo sequi. Ipsam.
+        </p>
+
+        <div class="testimonial-user">
+          <img src="pic6.png" alt="Client">
+          <div>
+            <h4>Sarah Johnson</h4>
+            <span>Client</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- dots -->
+   <div class="testimonial-dots">
+  <span class="dot active"></span>
+  <span class="dot"></span>
+  <span class="dot"></span>
+  <span class="dot"></span>
+</div>
+
+
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="blog-section" data-aos="fade-up" data-aos-duration="3000">
+  <div class="container" data-aos="fade-up" data-aos-duration="3000">
+    <div class="section-title">
+      <span>OUR BLOG</span>
+      <h2>Latest Blog Updates</h2>
+    </div>
+
+    <div class="blog-grid" data-aos="fade-up" data-aos-duration="3000">
+      <!-- Blog Card -->
+      <div class="blog-card">
+        <div class="blog-image">
+          <img src="image_3.jpg" alt="Blog">
+          <div class="blog-meta">
+           <span><i class="fa-regular fa-calendar"></i> Sept 06, 2020</span>
+  <span><i class="fa-regular fa-user"></i> Admin</span>
+  <span><i class="fa-regular fa-comments"></i> 3</span>
+          </div>
+        </div>
+        <div class="blog-content">
+          <h3>Best for any industrial & business solution</h3>
+          <a href="single.html" class="btn-read">Read More</a>
+        </div>
+      </div>
+
+      <!-- Blog Card -->
+      <div class="blog-card" data-aos="fade-up" data-aos-duration="3000">
+        <div class="blog-image">
+          <img src="image_4.jpg" alt="Blog">
+          <div class="blog-meta">
+           <span><i class="fa-regular fa-calendar"></i> Sept 06, 2020</span>
+  <span><i class="fa-regular fa-user"></i> Admin</span>
+  <span><i class="fa-regular fa-comments"></i> 3</span>
+          </div>
+        </div>
+        <div class="blog-content">
+          <h3>Best for any industrial & business solution</h3>
+          <a href="single.html" class="btn-read">Read More</a>
+        </div>
+      </div>
+
+      <!-- Blog Card -->
+      <div class="blog-card" data-aos="fade-up" data-aos-duration="3000">
+        <div class="blog-image">
+          <img src="build99.webp" alt="Blog">
+          <div class="blog-meta">
+            <span><i class="fa-regular fa-calendar"></i> Sept 06, 2020</span>
+  <span><i class="fa-regular fa-user"></i> Admin</span>
+  <span><i class="fa-regular fa-comments"></i> 3</span>
+          </div>
+        </div>
+        <div class="blog-content">
+          <h3>Best for any industrial & business solution</h3>
+          <a href="single.html" class="btn-read">Read More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="vini-cta-block">
+    <div class="benzema-overlay">
+        <div class="hazard-container">
+            <div class="rodrygo-text-side">
+                <span class="militao-top-label">Working With Us</span>
+                <h2 class="alaba-main-title">
+                    <span class="orange-highlight">Contractors</span> & Construction <br> 
+                    Managers <span class="yellow-highlight">Since 1985</span>
+                </h2>
+                <div class="valverde-btn-area">
+                    <a href="contact.html" class="camavinga-quote-btn">Get a Quote</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="wilcon-newsletter">
+  <div class="wilcon-newsletter-inner">
+
+    <span class="wilcon-newsletter-label">— Our Newsletter</span>
+
+    <h2 class="wilcon-newsletter-title">
+      Join Our Newsletter for
+      <span>Exclusive Deals & Construction Insights!</span>
+    </h2>
+
+    <form class="wilcon-newsletter-form">
+      <div class="wilcon-input-wrap">
+        <span class="wilcon-input-icon">
+          <i class="fa fa-envelope"></i>
+        </span>
+        <input type="email" placeholder="Enter Email Address" required>
+      </div>
+
+      <button type="submit" class="wilcon-newsletter-btn">
+        Subscribe
+      </button>
+    </form>
+
+    <!-- Decorative images (optional) -->
+    <img src="hook.png" alt="" class="wilcon-newsletter-hook">
+    <img src="const4.avif" alt="" class="wilcon-newsletter-excavator">
+
+  </div>
+</section>
+
+
+<footer class="site-footer" id="CONTACTS" data-aos="fade-up" data-aos-duration="3000">
+  <div class="footer-container" data-aos="fade-up" data-aos-duration="3000">
+
+    <div class="footer-col">
+      <h4>About</h4>
+      <p>
+       We operate with full professional responsibility, ensuring safety, compliance, and accountability at every stage of the construction process.
+      </p>
+
+      <div class="footer-socials">
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.facebook.com/mohadefantastic.powy/"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/mohamed_ahmd_officiall/"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Links</h4>
+      <ul>
+        <li><a href="#HOME">HOME</a></li>
+        <li><a href="about.html">ABOUT US</a></li>
+        <li><a href="services.html">SERVICES</a></li>
+        <li><a href="projects.html">PROJECTS</a></li>
+        <li><a href="blog.html">BLOG</a></li>
+        <li><a href="contact.html">CONTACTS</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Customer Services</a></li>
+        <li><a href="#">Construction
+</a></li>
+        <li><a href="#">Architecture</a></li>
+        <li><a href="#">Reliable Equipment</a></li>
+        <li><a href="#">Renovation</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Have a Questions?</h4>
+      <ul class="footer-contact">
+        <li><i class="fas fa-map-marker-alt"></i> South C, Nairobi, Kenya</li>
+        <li><i class="fas fa-phone-alt"></i> +254 791 553 368</li>
+        <li><i class="fas fa-envelope"></i> hassanbadha33@gmail.com</li>
+      </ul>
+    </div>
+
+ 
+  </div>
+
+  <div class="footer-bottom">
+    <p>
+      © 2026 All rights reserved | Created  by Mohamed Ahmed 
+    </p>
+  </div>
+</footer>
+
+
+   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="window.js"></script>
+</body>
+</html> 

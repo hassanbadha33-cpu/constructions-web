@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>contacts</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- <link rel="stylesheet" href="style.css"> -->
+   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+ 
+  <link rel="stylesheet" href="contact.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+   
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div class="container d-flex justify-content-between align-items-center">
+    <span><i class="fa fa-paper-plane"></i> hassanbadha33@email.com</span>
+    <div class="top-social">
+  <a href="https://www.facebook.com/mohadefantastic.powy/" target="_blank">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+  <a href="https://www.instagram.com/mohamed_ahmd_officiall/" target="_blank">
+    <i class="fab fa-instagram"></i>
+  </a>
+  <a href="https://www.linkedin.com/in/mohamed-ahmed-11ba983a2/" target="_blank">
+    <i class="fab fa-linkedin-in"></i>
+  </a>
+  <a href="https://twitter.com/yourusername" target="_blank">
+    <i class="fab fa-twitter"></i>
+  </a>
+</div>
+
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="main-header" data-aos="fade-up" data-aos-duration="3000">
+  <div class="container header-wrapper">
+
+    <!-- LOGO -->
+    <div class="logo-box">
+      <div class="logo-icon">
+        <i class="fa fa-building"></i>
+      </div>
+      <div class="logo-text">
+        <h4>WILCON</h4>
+        <small>CONSTRUCTION COMPANY</small>
+      </div>
+    </div>
+
+    <!-- HEADER INFO -->
+    <div class="header-info">
+      <div class="info-item">
+        <i class="fa fa-phone"></i>
+        <div>
+          <strong>Free Call</strong><br>
+          <span>+254 791553368</span>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <i class="fa fa-paper-plane"></i>
+        <div>
+          <strong>Our Location</strong><br>
+          <span>Nairobi, Kenya</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</header>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+
+  <div class="container">
+    <button class="navbar-toggler" data-toggle="collapse" data-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav mr-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About US</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">SERVICES</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects.html">PROJECTS</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">BLOG</a></li>
+        <li class="nav-item active"><a class="nav-link" href="#CONTACTS">CONTACTS</a></li>
+      </ul>
+     <a class="btn inquire-btn" href="#" id="openQuote">INQUIRE NOW</a>
+
+<div class="quote-modal" id="quoteModal">
+   
+  <div class="quote-box">
+    <span class="close-modal" id="closeQuote">&times;</span>
+
+    <h3>Request Quote</h3>
+
+   <form id="quoteForm">
+  <input type="text" id="firstName" placeholder="First Name" required>
+  <input type="text" id="lastName" placeholder="Last Name" required>
+  <input type="email" id="email" placeholder="Email Address" required>
+  <input type="tel" id="phone" placeholder="Phone Number" required>
+
+  <select id="service" required>
+    <option value="" disabled selected>Select Your Service</option>
+    <option value="Construction">Construction</option>
+    <option value="Road Works">Road Works</option>
+    <option value="Renovation">Renovation</option>
+    <option value="Project Management">Project Management</option>
+  </select>
+
+  <textarea id="message" placeholder="Your Message" required></textarea>
+
+  <button type="submit">REQUEST A QUOTE</button>
+</form>
+
+  </div>
+</div>
+
+
+    </div>
+  </div>
+</nav>
+</section>
+
+<!-- HERO -->
+<section class="hero" data-aos="fade-up" data-aos-duration="3000">
+  <div class="container">
+    <h1>Building Quality <br> Delivering Trust</h1>
+    <p>
+      With years of experience in construction and industrial services, we help businesses and communities build stronger, safer, and smarter environments.
+    </p>
+    <!-- <div class="hero-btns">
+      <a href="#SERVICES" class="btn btn-orange">OUR SERVICES</a>
+      <a href="#CONTACTS" class="btn btn-outline">REQUEST A QUOTE</a>
+    </div> -->
+
+    <div class="hero-actions">
+  <a href="services.html" class="hero-btn hero-btn-primary">OUR SERVICES</a>
+  <a href="#" class="hero-btn hero-btn-outline">REQUEST A QUOTE</a>
+</div>
+
+  </div>
+</section>
+
+
+
+<!-- ===== CONTACT SECTION ===== -->
+<section class="contact">
+
+    <div class="contact-header">
+        <span>CONTACT US</span>
+        <h2>Let’s Build Something Great Together</h2>
+        <p>
+           Have a project in mind? Whether it’s residential, commercial, or industrial construction, our experienced team is ready to deliver quality workmanship, reliable timelines, and outstanding results. Contact us today to get started.
+        </p>
+    </div>
+
+    <div class="contact-wrapper">
+
+        <!-- Contact Form -->
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="text" placeholder="Subject">
+            <textarea placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+            <div class="info-box">
+                <span>📍</span>
+                <div>
+                    <h4>Address</h4>
+                    <p>Nairobi,Kenya</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <span>📞</span>
+                <div>
+                    <h4>Phone</h4>
+                    <p>+254 791 553 368</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <span>✉️</span>
+                <div>
+                    <h4>Email</h4>
+                    <p>info@Wilcon.com</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <span>🌐</span>
+                <div>
+                    <h4>Website</h4>
+                    <p>www.wilcon.com</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- ===== MAP PLACEHOLDER ===== -->
+
+<div class="map-area">
+    <iframe 
+        src="https://www.google.com/maps?q=Nairobi,Kenya&output=embed"
+        allowfullscreen=""
+        loading="lazy">
+    </iframe>
+</div>
+
+
+
+
+<section class="faq-section py-5">
+  <div class="container">
+    
+    <div class="text-center mb-5">
+      <small class="text-warning fw-semibold">FAQs</small>
+      <h2 class="fw-bold">
+       Frequently Asked Questions? <span class="text-warning"></span>
+      </h2>
+    </div>
+
+    <div class="row g-4 align-items-start">
+
+      <div class="col-lg-7">
+        <div class="accordion faq-accordion" id="faqAccordion">
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                What services does your construction company provide?
+              </button>
+            </h2>
+            <div id="faq1" class="accordion-collapse collapse show">
+              <div class="accordion-body">
+                We provide complete construction solutions including residential and commercial building, renovations, project management, and industrial construction services from planning to final delivery.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
+                Are there any hidden costs involved in projects?
+              </button>
+            </h2>
+            <div id="faq2" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                No. We believe in full transparency. All costs are clearly outlined in the project agreement before work begins, ensuring there are no surprises during construction.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq3">
+                How do you determine the cost of a project?
+              </button>
+            </h2>
+            <div id="faq3" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                Project costs are calculated based on design complexity, materials used, project duration, labor requirements, and site conditions to ensure accuracy and fairness.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq4">
+                Do you offer free consultations and quotations?
+              </button>
+            </h2>
+            <div id="faq4" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                Yes, we provide free initial consultations and detailed project quotations to help clients make informed decisions before starting construction.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+ 
+      <div class="col-lg-5">
+        <div class="faq-help-card">
+          <div class="icon">💬</div>
+          <h4>Need more clarification?</h4>
+          <p>
+            Our professional team is always ready to answer your questions and guide you through every step of your construction journey.
+          </p>
+          <a href="contact.html" class="btn btn-warning">Contact Us</a>
+
+          <div class="support-box mt-4">
+            <strong>24/7 Support</strong>
+            <p>+254 791 553 368</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section> 
+
+
+
+<section class="newsletter-section">
+    <!-- <div class="crane-hook">
+        <img src="crane.webp" alt="Crane Hook">
+    </div> -->
+    <div class="excavator">
+        <img src="const4.avif" alt="Excavator">
+    </div>
+
+    <div class="newsletter-content">
+        <div class="sub-header">
+            <span class="line"></span> Our Newsletter
+        </div>
+        <h1>Join Our Newsletter for <span>Exclusive Deals & Construction Insights!</span></h1>
+
+        <form class="subscribe-form">
+            <div class="input-wrapper">
+                <i class="envelope-icon">✉</i>
+                <input type="email" placeholder="Enter Email Address" required>
+            </div>
+            <button type="submit" class="ttoni">Subscribe</button>
+        </form>
+    </div>
+</section> 
+
+
+
+<footer class="site-footer" id="CONTACTS" data-aos="fade-up" data-aos-duration="3000">
+  <div class="footer-container" data-aos="fade-up" data-aos-duration="3000">
+
+    <div class="footer-col">
+      <h4>About</h4>
+      <p>
+       We operate with full professional responsibility, ensuring safety, compliance, and accountability at every stage of the construction process.
+      </p>
+
+      <div class="footer-socials">
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.facebook.com/mohadefantastic.powy/"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/mohamed_ahmd_officiall/"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Links</h4>
+     <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">ABOUT US</a></li>
+        <li><a href="services.html">SERVICES</a></li>
+        <li><a href="projects.html">PROJECTS</a></li>
+        <li><a href="blog.html">BLOG</a></li>
+        <li><a href="contact.html">CONTACTS</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Customer Services</a></li>
+        <li><a href="#">Construction
+</a></li>
+        <li><a href="#">Architecture</a></li>
+        <li><a href="#">Reliable Equipment</a></li>
+        <li><a href="#">Renovation</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Have a Questions?</h4>
+      <ul class="footer-contact">
+        <li><i class="fas fa-map-marker-alt"></i> South C, Nairobi, Kenya</li>
+        <li><i class="fas fa-phone-alt"></i> +254 791 553 368</li>
+        <li><i class="fas fa-envelope"></i> hassanbadha33@gmail.com</li>
+      </ul>
+    </div>
+
+ 
+  </div>
+
+  <div class="footer-bottom">
+    <p>
+      © 2026 All rights reserved | Created  by Mohamed Ahmed 
+    </p>
+  </div>
+</footer>
+
+
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="window.js"></script>
+</body>
+</html> 

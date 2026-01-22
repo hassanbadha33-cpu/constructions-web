@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>single Construction</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="single.css">
+   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+ 
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div class="container d-flex justify-content-between align-items-center">
+    <span><i class="fa fa-paper-plane"></i> hassanbadha33@email.com</span>
+    <div class="top-social">
+  <a href="https://www.facebook.com/mohadefantastic.powy/" target="_blank">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+  <a href="https://www.instagram.com/mohamed_ahmd_officiall/" target="_blank">
+    <i class="fab fa-instagram"></i>
+  </a>
+  <a href="https://www.linkedin.com/in/mohamed-ahmed-11ba983a2/" target="_blank">
+    <i class="fab fa-linkedin-in"></i>
+  </a>
+  <a href="https://twitter.com/yourusername" target="_blank">
+    <i class="fab fa-twitter"></i>
+  </a>
+</div>
+
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="main-header" data-aos="fade-up" data-aos-duration="3000">
+  <div class="container header-wrapper">
+
+    <!-- LOGO -->
+    <div class="logo-box">
+      <div class="logo-icon">
+        <i class="fa fa-building"></i>
+      </div>
+      <div class="logo-text">
+        <h4>WILCON</h4>
+        <small>CONSTRUCTION COMPANY</small>
+      </div>
+    </div>
+
+    <!-- HEADER INFO -->
+    <div class="header-info">
+      <div class="info-item">
+        <i class="fa fa-phone"></i>
+        <div>
+          <strong>Free Call</strong><br>
+          <span>+254 791553368</span>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <i class="fa fa-paper-plane"></i>
+        <div>
+          <strong>Our Location</strong><br>
+          <span>Nairobi, Kenya</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</header>
+
+<!-- NAVBAR -->
+ <section id="HOME">
+<nav class="navbar navbar-expand-lg navbar-dark">
+
+  <div class="container">
+    <button class="navbar-toggler" data-toggle="collapse" data-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav mr-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About US</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">SERVICES</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects.html">PROJECTS</a></li>
+        <li class="nav-item  active"><a class="nav-link" href="blog.html">BLOG</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">CONTACTS</a></li>
+      </ul>
+     <a class="btn inquire-btn" href="#" id="openQuote">INQUIRE NOW</a>
+
+<div class="quote-modal" id="quoteModal">
+   
+  <div class="quote-box">
+    <span class="close-modal" id="closeQuote">&times;</span>
+
+    <h3>Request Quote</h3>
+
+   <form id="quoteForm">
+  <input type="text" id="firstName" placeholder="First Name" required>
+  <input type="text" id="lastName" placeholder="Last Name" required>
+  <input type="email" id="email" placeholder="Email Address" required>
+  <input type="tel" id="phone" placeholder="Phone Number" required>
+
+  <select id="service" required>
+    <option value="" disabled selected>Select Your Service</option>
+    <option value="Construction">Construction</option>
+    <option value="Road Works">Road Works</option>
+    <option value="Renovation">Renovation</option>
+    <option value="Project Management">Project Management</option>
+  </select>
+
+  <textarea id="message" placeholder="Your Message" required></textarea>
+
+  <button type="submit">REQUEST A QUOTE</button>
+</form>
+
+  </div>
+</div>
+
+
+    </div>
+  </div>
+</nav>
+</section>
+
+<section class="blog-single">
+  <div class="container blog-grid">
+
+    <!-- MAIN CONTENT -->
+    <div class="blog-content">
+      <h1>It Is a Long Established Fact in Modern Construction</h1>
+
+      <p class="intro">
+       Architecture plays a vital role in defining how people live, work, and interact within urban spaces. Well-designed buildings improve quality of life while maintaining harmony with the surrounding environment.
+      </p>
+
+      <img src="image_3.jpg" alt="Blog Image">
+
+      <p>
+        Modern architectural approaches combine creativity with engineering precision. Architects today focus on sustainability, durability, and innovation to create spaces that are both beautiful and functional.
+      </p>
+    </div>
+
+    <!-- SIDEBAR -->
+    <aside class="blog-sidebar">
+
+      <!-- SEARCH -->
+      <div class="sidebar-box">
+        <input type="text" placeholder="Type a keyword and hit enter">
+      </div>
+
+      <!-- SERVICES -->
+      <div class="sidebar-box">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="architecture.html">Architecture <span>(12)</span></a></li>
+          <li><a href="construction.html">Construction <span>(22)</span></a></li>
+          <li><a href="renovation.html">Renovation <span>(37)</span></a></li>
+          <li><a href="interior.html">Interior & Exterior <span>(42)</span></a></li>
+          <li><a href="chemical.html">Chemical Research <span>(42)</span></a></li>
+          <li><a href="petroleum.html">Petroleum & Gas <span>(42)</span></a></li>
+        </ul>
+      </div>
+
+      <!-- RECENT BLOG -->
+      <div class="sidebar-box">
+        <h3>Recent Blog</h3>
+
+        <div class="recent-post">
+          <img src="buil15.jpg">
+          <div>
+            <a href="blog-single.html">Even the all-powerful Pointing</a>
+            <span>Sept 06, 2020 • Admin • 19</span>
+          </div>
+        </div>
+
+        <div class="recent-post">
+          <img src="buil16.webp">
+          <div>
+            <a href="blog-single.html">Even the all-powerful Pointing</a>
+            <span>Sept 06, 2020 • Admin • 19</span>
+          </div>
+        </div>
+
+      </div>
+
+    </aside>
+
+  </div>
+
+
+
+
+
+    <div class="container">
+        <main class="content">
+            <h1> Modern Urban Infrastructure</h1>
+            <p class="intro">
+                Our latest commercial project focuses on sustainable urban development. By integrating energy-efficient 
+                lighting systems and glass-reinforced structural steel, we have created a landmark that balances 
+                aesthetic appeal with industrial durability.
+            </p>
+
+            <div class="main-image">
+                <img src="buil17.jpg" alt="Modern construction at night">
+            </div>
+
+            <article>
+                <p>Developing modern skylines requires more than just materials; it requires a vision for the future. 
+                This project involved over 200 skilled engineers and architects working in unison to deliver a 
+                structure that meets the highest safety standards while pushing the boundaries of contemporary design.</p>
+                
+                <p>The foundation utilizes advanced seismic-resistant technology, ensuring long-term stability in 
+                diverse environmental conditions. We prioritize the use of locally sourced materials to reduce 
+                the carbon footprint of our logistics chain.</p>
+            </article>
+
+<br>
+<br>
+
+            <aside class="sidebar">
+    <div class="widget">
+        <div class="recent-post">
+            <img src="buil10.webp" alt="Building project" class="thumb">
+            <div class="post-info">
+                <h3><a href="#">Sustainable skyscrapers: The future of urban design</a></h3>
+                <div class="meta">SEPT. 06, 2020 &nbsp; ADMIN &nbsp; 19</div>
+            </div>
+        </div>
+
+        <div class="recent-post">
+            <img src="buil11.webp" alt="Bridge design" class="thumb">
+            <div class="post-info">
+                <h3><a href="#">Safety protocols for high-rise steel construction</a></h3>
+                <div class="meta">SEPT. 06, 2020 &nbsp; ADMIN &nbsp; 19</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="widget">
+        <h2 class="widget-title">Tag Cloud</h2>
+        <div class="tag-cloud">
+            <a href="#" class="tag-link">CONSTRUCTION</a>
+            <a href="#" class="tag-link">BUILD</a>
+            <a href="#" class="tag-link">ARCHITECT</a>
+            <a href="#" class="tag-link">HAMMER</a>
+            <a href="#" class="tag-link">BUILDING</a>
+            <a href="#" class="tag-link">CONSTRUCT</a>
+            <a href="#" class="tag-link">MACHINE</a>
+            <a href="#" class="tag-link">SYSTEM</a>
+        </div>
+    </div>
+
+</aside> 
+        </main>
+
+<!-- 
+<aside class="sidebar">
+    <div class="widget">
+        <div class="recent-post">
+            <img src="buil10.webp" alt="Building project" class="thumb">
+            <div class="post-info">
+                <h3><a href="#">Sustainable skyscrapers: The future of urban design</a></h3>
+                <div class="meta">SEPT. 06, 2020 &nbsp; ADMIN &nbsp; 19</div>
+            </div>
+        </div>
+
+        <div class="recent-post">
+            <img src="buil11.webp" alt="Bridge design" class="thumb">
+            <div class="post-info">
+                <h3><a href="#">Safety protocols for high-rise steel construction</a></h3>
+                <div class="meta">SEPT. 06, 2020 &nbsp; ADMIN &nbsp; 19</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="widget">
+        <h2 class="widget-title">Tag Cloud</h2>
+        <div class="tag-cloud">
+            <a href="#" class="tag-link">CONSTRUCTION</a>
+            <a href="#" class="tag-link">BUILD</a>
+            <a href="#" class="tag-link">ARCHITECT</a>
+            <a href="#" class="tag-link">HAMMER</a>
+            <a href="#" class="tag-link">BUILDING</a>
+            <a href="#" class="tag-link">CONSTRUCT</a>
+            <a href="#" class="tag-link">MACHINE</a>
+            <a href="#" class="tag-link">SYSTEM</a>
+        </div>
+    </div>
+
+</aside>  -->
+
+        
+
+    </div>
+</section>
+
+
+<div class="category-tabs">
+    <a href="#" class="tab">CONSTRUCTIONS</a>
+    <a href="#" class="tab">RENOVATION</a>
+    <a href="#" class="tab">ARCHITECTURE</a>
+    <!-- <a href="#" class="tab">INTERIOR & EXTERIOR</a> -->
+</div>
+
+<hr class="section-divider">
+
+<div class="author-box">
+    <img src="eng14.jpg" alt="John Henderson" class="author-img">
+    <div class="author-info">
+        <h3>John Henderson</h3>
+        <p>Lead Site Engineer with over 15 years of experience in structural steel and urban planning. Dedicated to sustainable building practices and architectural innovation.</p>
+    </div>
+</div>
+
+<section class="comments-area">
+    <h2> Comments</h2>
+
+    <div class="comment-item">
+        <img src="eng8.jpeg" alt="User" class="avatar">
+        <div class="comment-body">
+            <h4>Khalid Mohamed</h4>
+            <div class="comment-meta">OCTOBER 26, 2025 AT 2:45 PM</div>
+            <p>The structural analysis on the load-bearing columns was incredibly insightful. <br> Are you planning to release a technical white paper on the seismic testing results?</p>
+            <a href="#" class="reply-btn">REPLY</a>
+        </div>
+    </div>
+
+    <div class="comment-item">
+        <img src="pic6.png" alt="User" class="avatar">
+        <div class="comment-body">
+            <h4>Sarah Jenkins</h4>
+            <div class="comment-meta">OCTOBER 26, 2025 AT 3:12 PM</div>
+            <p>I love the use of eco-friendly concrete in this build. <br> It’s great to see major firms prioritizing the environment <br> without compromising structural integrity.</p>
+            <a href="#" class="reply-btn">REPLY</a>
+        </div>
+    </div>
+
+
+
+ <div class="comment-item">
+        <img src="OIP.webp" alt="User" class="avatar">
+        <div class="comment-body">
+            <h4>janet amad</h4>
+            <div class="comment-meta">OCTOBER 26, 2025 AT 3:12 PM</div>
+           <p>Solid execution on the site-cast concrete foundations. <br> The finishing is incredibly smooth, and the structural integrity looks world-class. <br> Great job to the masonry team!</p>
+            <a href="#" class="reply-btn">REPLY</a>
+        </div>
+    </div>
+
+
+ <div class="comment-item">
+        <img src="OIP (1).webp" alt="User" class="avatar">
+        <div class="comment-body">
+            <h4>Srk shahru</h4>
+            <div class="comment-meta">OCTOBER 26, 2025 AT 3:12 PM</div>
+           <p>I'm curious about the procurement process for the recycled steel <br> used in the main frame. Did you face any supply chain delays, <br> or was the logistics plan robust enough to handle the volume?</p>
+            <a href="#" class="reply-btn">REPLY</a>
+        </div>
+    </div>
+
+
+     <div class="comment-item">
+        <img src="oip9.webp" alt="User" class="avatar">
+        <div class="comment-body">
+            <h4> Rodrigo</h4>
+            <div class="comment-meta">OCTOBER 26, 2025 AT 3:12 PM</div>
+            <p>The choice of high-performance glazing for the curtain  <br>wall system is excellent.It really maximizes natural light  <br>while keeping the thermal loads under control for the HVAC system.</p>
+            <a href="#" class="reply-btn">REPLY</a>
+        </div>
+    </div>
+
+
+
+<hr class="form-divider">
+
+<section class="comment-form-section">
+    <h3>Leave a comment</h3>
+    
+    <form action="#" class="comment-form">
+        <div class="form-group">
+            <label for="name">Name *</label>
+            <input type="text" id="name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="website">Website</label>
+            <input type="url" id="website">
+        </div>
+
+        <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="8"></textarea>
+        </div>
+
+        <div class="form-submit">
+            <button type="submit" class="post-btn">POST COMMENT</button>
+        </div>
+    </form>
+</section>
+
+
+
+
+
+
+    </section>
+
+
+<section class="wilcon-newsletter">
+  <div class="wilcon-newsletter-inner">
+
+    <span class="wilcon-newsletter-label">— Our Newsletter</span>
+
+    <h2 class="wilcon-newsletter-title">
+      Join Our Newsletter for
+      <span>Exclusive Deals & Construction Insights!</span>
+    </h2>
+
+    <form class="wilcon-newsletter-form">
+      <div class="wilcon-input-wrap">
+        <span class="wilcon-input-icon">
+          <i class="fa fa-envelope"></i>
+        </span>
+        <input type="email" placeholder="Enter Email Address" required>
+      </div>
+
+      <button type="submit" class="wilcon-newsletter-btn">
+        Subscribe
+      </button>
+    </form>
+
+    <!-- Decorative images (optional) -->
+    <img src="hook.png" alt="" class="wilcon-newsletter-hook">
+    <img src="const4.avif" alt="" class="wilcon-newsletter-excavator">
+
+  </div>
+</section>
+
+
+
+
+<footer class="site-footer" id="CONTACTS" data-aos="fade-up" data-aos-duration="3000">
+  <div class="footer-container" data-aos="fade-up" data-aos-duration="3000">
+
+    <div class="footer-col">
+      <h4>About</h4>
+      <p>
+       We operate with full professional responsibility, ensuring safety, compliance, and accountability at every stage of the construction process.
+      </p>
+
+      <div class="footer-socials">
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.facebook.com/mohadefantastic.powy/"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/mohamed_ahmd_officiall/"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Links</h4>
+      <<ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">ABOUT US</a></li>
+        <li><a href="services.html">SERVICES</a></li>
+        <li><a href="projects.html">PROJECTS</a></li>
+        <li><a href="blog.html">BLOG</a></li>
+        <li><a href="contact.html">CONTACTS</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Customer Services</a></li>
+        <li><a href="#">Construction
+</a></li>
+        <li><a href="#">Architecture</a></li>
+        <li><a href="#">Reliable Equipment</a></li>
+        <li><a href="#">Renovation</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Have a Questions?</h4>
+      <ul class="footer-contact">
+        <li><i class="fas fa-map-marker-alt"></i> South C, Nairobi, Kenya</li>
+        <li><i class="fas fa-phone-alt"></i> +254 791 553 368</li>
+        <li><i class="fas fa-envelope"></i> hassanbadha33@gmail.com</li>
+      </ul>
+    </div>
+
+ 
+  </div>
+
+  <div class="footer-bottom">
+    <p>
+      © 2026 All rights reserved | Created  by Mohamed Ahmed 
+    </p>
+  </div>
+</footer>
+
+
+
+
+   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="window.js"></script>
+</body>
+</html> 
